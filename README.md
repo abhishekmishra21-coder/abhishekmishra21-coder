@@ -22,7 +22,7 @@ B.Tech CSE graduate (2026) and **Full Stack Developer** at **Coxfuture Technolog
 
 - 🏢 Full Stack Developer @ **Coxfuture Technologies** (Sep 2026 - Present)
 - 🎯 Previously Frontend Developer Intern @ **Khwaaish** (Dec 2025 - Feb 2026)
-- 🚀 Built a **multi-tenant School CRM**, a **real-time delivery platform** and an **AI voice agent SaaS**
+- 🚀 Built a **multi-tenant School CRM**, a **real-time delivery platform** 
 - 🌱 Currently learning **[Spring Boot / System Design / GenAI]**
 - 💬 Ask me about **React, Next.js, Node.js, MongoDB, REST APIs, Socket.io, LLM integration**
 - 📫 Reach me: **[abhimishra902687@gmail.com](mailto:abhimishra902687@gmail.com)**

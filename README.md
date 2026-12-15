@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+(MERN+%2B+Next.js);Building+AI+Voice+Agent+Platforms;Real-time+apps+with+Socket.io;B.Tech+CSE+Graduate+2026" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=365F55&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+(MERN+%2B+Next.js);Building+AI+Voice+Agent+Platforms;Real-time+apps+with+Socket.io;B.Tech+CSE+Graduate+2026" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@ B.Tech CSE graduate (2026) and **Full Stack Developer** at **Coxfuture Technolog
 - 🏢 Full Stack Developer @ **Coxfuture Technologies** (Sep 2026 - Present)
 - 🎯 Previously Frontend Developer Intern @ **Khwaaish** (Dec 2025 - Feb 2026)
 - 🚀 Built a **multi-tenant School CRM**, a **real-time delivery platform** and an **AI voice agent SaaS**
-- 🌱 Currently learning **[Spring Boot / System Design / apna topic]**
+- 🌱 Currently learning **[Spring Boot / System Design / GenAI]**
 - 💬 Ask me about **React, Next.js, Node.js, MongoDB, REST APIs, Socket.io, LLM integration**
 - 📫 Reach me: **[abhimishra902687@gmail.com](mailto:abhimishra902687@gmail.com)**
 
